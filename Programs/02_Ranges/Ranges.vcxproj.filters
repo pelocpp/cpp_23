@@ -45,6 +45,9 @@
     <None Include="Readme_00_Motivation.md">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="Readme_07_CustomViewImplementation.md">
+      <Filter>Resource Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Program.cpp">
@@ -66,6 +69,9 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Ranges_00_Motivation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Ranges_07_CustomViewImplementation.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

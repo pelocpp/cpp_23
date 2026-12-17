@@ -2,11 +2,16 @@
 // Ranges_00_Motivation.cpp
 // ===========================================================================
 
-import std;
+#include <algorithm>
+#include <cstddef>
+#include <iostream>
+#include <print>
+#include <ranges>
+#include <vector>
 
-namespace Cpp20Ranges_Motivation
-{
-    static void motivation_01_errors()
+namespace {
+
+    void motivation_01_errors()
     {
         std::vector<int> numbers = { 1, 4, 2, 3 };
         // std::list<int> numbers = { 1, 4, 2, 3 };
@@ -19,7 +24,7 @@ namespace Cpp20Ranges_Motivation
         std::ranges::copy(numbers, std::ostream_iterator<int>(std::cout, ", "));
     }
 
-    static void motivation_02_errors()
+    void motivation_02_errors()
     {
         std::vector<int> numbers = { 1, 4, 2, 3 };
         // std::list<int> numbers = { 1, 4, 2, 3 };
@@ -29,7 +34,7 @@ namespace Cpp20Ranges_Motivation
         std::ranges::copy(numbers, std::ostream_iterator<int>(std::cout, ", "));
     }
 
-    static void motivation_02_readability()
+    void motivation_02_readability()
     {
         std::vector<int> vec1{ 1, 2, 3, 4, 5 };
         std::vector<int> vec2;
@@ -67,7 +72,7 @@ namespace Cpp20Ranges_Motivation
         return n % 2 == 0;
     }
 
-    static void motivation_03_classic()
+    void motivation_03_classic()
     {
         std::vector<int> numbers{ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
 
@@ -95,7 +100,7 @@ namespace Cpp20Ranges_Motivation
         std::println("");
     }
 
-    static void motivation_03_ranges()
+    void motivation_03_ranges()
     {
         std::vector<int> numbers{ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
 
@@ -116,7 +121,7 @@ namespace Cpp20Ranges_Motivation
         double m_price;
     };
 
-    static void motivation_04_classic()
+    void motivation_04_classic()
     {
         std::vector<Book> books 
         {
@@ -141,7 +146,7 @@ namespace Cpp20Ranges_Motivation
         std::println("");
     }
 
-    static void motivation_04_ranges()
+    void motivation_04_ranges()
     {
         std::vector<Book> books
         {
@@ -172,8 +177,6 @@ namespace Cpp20Ranges_Motivation
 
 void ranges_00_motivation()
 {
-    using namespace Cpp20Ranges_Motivation;
-
     motivation_01_errors();
     motivation_02_errors();
     motivation_02_readability();

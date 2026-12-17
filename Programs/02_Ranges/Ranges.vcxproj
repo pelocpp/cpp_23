@@ -121,7 +121,7 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpplatest</LanguageStandard>
-      <BuildStlModules>true</BuildStlModules>
+      <BuildStlModules>false</BuildStlModules>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -149,6 +149,7 @@
     <None Include="Readme_00_Motivation.md" />
     <None Include="Readme_04_ViewImplementation.md" />
     <None Include="Readme_05_MiscExamples.md" />
+    <None Include="Readme_07_CustomViewImplementation.md" />
     <None Include="_Readme_Legacy.md" />
     <None Include="Readme.md" />
     <None Include="Readme_01_Algorithms.md" />
@@ -163,6 +164,7 @@
     <ClCompile Include="Ranges_04_ViewImplementation.cpp" />
     <ClCompile Include="Ranges_05_MiscExamples.cpp" />
     <ClCompile Include="Ranges_06_RealworldExamples.cpp" />
+    <ClCompile Include="Ranges_07_CustomViewImplementation.cpp" />
     <None Include="Readme_06_RealWorldExamples.md">
       <FileType>Document</FileType>
     </None>

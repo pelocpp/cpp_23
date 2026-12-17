@@ -2,7 +2,13 @@
 // Ranges_05_MiscExamples.cpp
 // ===========================================================================
 
-import std;
+#include <algorithm>
+#include <iostream>
+#include <numeric>
+#include <print>
+#include <ranges>
+#include <vector>
+#include <iomanip>
 
 namespace Cpp20RangesMiscellaneousExamples
 {

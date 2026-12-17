@@ -2,7 +2,10 @@
 // Ranges_Ex_04_ViewImplementation.cpp
 // ===========================================================================
 
-import std;
+#include <algorithm>
+#include <iostream>
+#include <ranges>
+#include <vector>
 
 namespace Cpp20RangesViewImplementationExample_01
 {
@@ -187,7 +190,7 @@ namespace views
 // ===========================================================================
 // ===========================================================================
 
-void ranges_ex_09_test_custom_view_01()
+void ranges_ex_04_test_custom_view_01()
 {
     using namespace Cpp20RangesViewImplementationExample_01;
 
@@ -203,7 +206,7 @@ void ranges_ex_09_test_custom_view_01()
     std::cout << std::endl;
 }
 
-void ranges_ex_09_test_custom_view_02()
+void ranges_ex_04_test_custom_view_02()
 {
     using namespace Cpp20RangesViewImplementationExample_02;
 
@@ -219,7 +222,7 @@ void ranges_ex_09_test_custom_view_02()
     std::cout << std::endl;
 }
 
-void ranges_ex_09_test_custom_view_03()
+void ranges_ex_04_test_custom_view_03()
 {
     using namespace Cpp20RangesViewImplementationExample_02;
 
@@ -238,9 +241,9 @@ void ranges_ex_09_test_custom_view_03()
 
 void ranges_04_view_implementation()
 {
-    ranges_ex_09_test_custom_view_01();
-    ranges_ex_09_test_custom_view_02();
-    ranges_ex_09_test_custom_view_03();
+    ranges_ex_04_test_custom_view_01();
+    ranges_ex_04_test_custom_view_02();
+    ranges_ex_04_test_custom_view_03();
 }
 
 // ===========================================================================

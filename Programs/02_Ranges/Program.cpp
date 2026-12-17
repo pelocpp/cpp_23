@@ -8,6 +8,7 @@ void ranges_02_views();
 void ranges_04_view_implementation();
 void ranges_05_examples();
 void ranges_06_examples();
+void ranges_07_custom_view_implementation();
 
 int main()
 {
@@ -17,6 +18,7 @@ int main()
     ranges_04_view_implementation();
     ranges_05_examples();
     ranges_06_examples();
+    ranges_07_custom_view_implementation();
     return 0;
 }
 

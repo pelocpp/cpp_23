@@ -24,6 +24,8 @@
 
 ## [Einige &ldquo;Real-World&rdquo;-Aufgaben](Readme_06_RealWorldExamples.md)
 
+## [Implementierung einer benutzerdefinierten View](Readme_07_CustomViewImplementation.md)
+
 ---
 
 [Zurück](../../Readme.md)

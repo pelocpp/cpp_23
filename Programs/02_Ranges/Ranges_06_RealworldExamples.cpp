@@ -2,7 +2,12 @@
 // Ranges_06_RealworldExamples.cpp
 // ===========================================================================
 
-import std;
+#include <list>
+#include <numeric>
+#include <print>
+#include <ranges>
+#include <vector>
+#include <sstream>
 
 namespace Cpp20RangesRealworldExamples
 {

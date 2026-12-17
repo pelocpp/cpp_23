@@ -110,7 +110,7 @@ Das Iterieren eines Bereichs betrachten wir am Beispiel einer `print`-Funktion:
 
 
 *Hinweis*:<br />
-Wozu wird für die `print`-Methoden immer eine Parameter des Typs `auto&& range` verwendet?
+Wozu wird für die `print`-Methode immer ein Parameter des Typs `auto&& range` verwendet?
 Betrachten Sie dazu dieses Beispiel:
 
 ```cpp

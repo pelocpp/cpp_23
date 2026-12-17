@@ -2,7 +2,13 @@
 // Ranges_01_Algorithms.cpp
 // ===========================================================================
 
-import std;
+#include <algorithm>
+#include <iostream>
+#include <list>
+#include <numeric>
+#include <print>
+#include <ranges>
+#include <vector>
 
 void hint()
 {

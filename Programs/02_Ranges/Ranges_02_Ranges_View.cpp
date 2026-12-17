@@ -2,7 +2,14 @@
 // Ranges_Ex_02_Ranges_View.cpp
 // ===========================================================================
 
-import std;
+#include <algorithm>
+#include <iostream>
+#include <list>
+#include <numeric>
+#include <print>
+#include <ranges>
+#include <string>
+#include <vector>
 
 namespace Cpp20Views
 {
